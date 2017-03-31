@@ -1,0 +1,2 @@
+ONG - TED - Eventos de recaudación de fondos.
+Nuestros posibles clientes son cualquier tipo de ONG interesada en la transparencia y la claridad a la hora del manejo de fondos. También en eventos de recaudación, charlas TED o cualquier tipo de eventos se podrá utilizar el adicional de la máquina de confeti. Principalmente el adicional se utilizara en grandes eventos ya que la máquina y el confeti tienen un costo elevado.
