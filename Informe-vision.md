@@ -24,6 +24,7 @@ Leandro tiene 40 años y una vez por año asiste a una charla TED, él no tenia 
 ***
 <h1>Competencia</h1>
  aca va la URL de la foto
+
 ***
 <h1>Valor Agregado</h1>
 
