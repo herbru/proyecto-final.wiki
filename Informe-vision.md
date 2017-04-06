@@ -24,3 +24,9 @@ Leandro tiene 40 años y una vez por año asiste a una charla TED, él no tenia 
 ***
 <h1>Competencia</h1>
 
+***
+<h1>Valor Agregado</h1>
+
+Nuestro valor agregado es la transparencia a través de la blockchain y la máquina de confeti.
+La blockchain es una base de datos que consiste en una cadena de bloques unidos entre sí, pero esta base de datos en vez de ser centralizada es compartida por todos los usuarios de la misma, que validan toda la información de esta base de datos. Estas características le sumarán transparencia y seguridad a nuestra plataforma.
+
