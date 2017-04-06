@@ -24,7 +24,7 @@ Leandro tiene 40 años y una vez por año asiste a una charla TED, él no tenia 
 ***
 <h1>Competencia</h1>
  
-![cuadro de competencia](https://gyazo.com/32a7b52c7972c0c80c4ed4845fff5db6)
+![cuadro de competencia](http://imgur.com/a/YKeLs)
 
 ***
 <h1>Valor Agregado</h1>
